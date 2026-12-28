@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## 10.9.3
+- Add the missing changelog entries, required by the CI publish check
+
+## 10.9.2
+- Update package flutter
+
 ## 10.9.1
 - Update package flutter
 
